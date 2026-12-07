@@ -1,6 +1,6 @@
 # Boden Harris — Portfolio
 
-Personal portfolio of Boden Harris, a Computer Science student at UMass Amherst, with a pixel-art space theme. Live at [bodenharris.vercel.app](https://bodenharris.vercel.app/).
+Personal portfolio of Boden Harris, a Computer Science student at UMass Amherst, with pixel-art panels on a clean, minimal background and a section for hiking photography. Live at [bodenharris.vercel.app](https://bodenharris.vercel.app/).
 
 ## Tech Stack
 
@@ -18,7 +18,8 @@ npm run dev
 
 ## Where things live
 
-- `src/lib/content.ts` - all the text: projects, experience, skills, links
+- `src/lib/content.ts` - all the text: projects, experience, skills, links, photo captions
 - `src/routes/layout.css` - theme colours (day and night) and the pixel utilities
-- `src/lib/pixel/` - the canvas art: starfield, footer horizon, sprites
+- `src/lib/pixel/` - the canvas art: planets, sprites, the cow abduction
+- `src/lib/assets/hiking/` - hiking photos; list them (and an optional page backdrop) under `photography` in `content.ts`
 - `src/lib/contact.remote.ts` - the contact form, forwarded to Formspree

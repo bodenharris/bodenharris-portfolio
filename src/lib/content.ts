@@ -142,3 +142,25 @@ export const skills = [
 		items: ['Svelte', 'SvelteKit', 'Tailwind CSS', 'Supabase', 'Unity', 'Docker', 'Git', 'Linux']
 	}
 ];
+
+/*
+ * Hiking photography. Drop image files (jpg, png, webp or avif, as large as you have) into
+ * src/lib/assets/hiking/ and list them here by file name. They're shown as-is, never pixelated.
+ */
+export type HikingPhoto = {
+	/** File name inside src/lib/assets/hiking/, e.g. 'mt-washington.jpg'. */
+	file: string;
+	/** Describes the photo for screen readers. */
+	alt: string;
+	/** Where it was taken; shown under the photo. */
+	place?: string;
+	/** When it was taken; shown under the photo. */
+	date?: string;
+};
+
+export const photography = {
+	/** One photo to sit softly behind the whole page. Leave it undefined for a plain background. */
+	backdrop: undefined as string | undefined,
+	intro: 'When I’m not at a keyboard I’m usually on a trail. A few photos from along the way.',
+	photos: [] as HikingPhoto[]
+};
