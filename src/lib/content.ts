@@ -159,8 +159,20 @@ export type FunGroup = { id: string; label: string; photos: FunPhoto[] };
 
 export const fun = {
 	groups: [
-		{ id: 'hiking', label: 'Hiking', photos: [] },
-		{ id: 'rugby', label: 'Rugby', photos: [] },
+		{
+			id: 'hiking',
+			label: 'Hiking',
+			photos: [
+				{ file: 'hiking/hike-1.jpg', alt: 'Sunset through tall pines over a sea of clouds, with a volcano rising in the distance' },
+				{ file: 'hiking/hike-2.jpg', alt: 'A hiker crossing a rocky summit above wide green valleys under heavy clouds' },
+				{ file: 'hiking/hike-3.jpg', alt: 'A still mountain lake reflecting forested slopes beneath a cloudy sky' }
+			]
+		},
+		{
+			id: 'rugby',
+			label: 'Rugby',
+			photos: [{ file: 'rugby/rugby-1.jpg', alt: 'Two teammates in white rugby jerseys standing arm in arm on a sunny pitch' }]
+		},
 		{ id: 'games', label: 'Game creation', photos: [] }
 	] as FunGroup[],
 	/**
