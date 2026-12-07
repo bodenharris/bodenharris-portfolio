@@ -1,7 +1,6 @@
 <script lang="ts">
 	import { buttonVariants } from '#lib/components/ui/button/index.js';
 	import Glyph from './glyph.svelte';
-	import PixelPlanet from './pixel-planet.svelte';
 	import ThemeToggle from './theme-toggle.svelte';
 
 	const links = [
@@ -16,15 +15,7 @@
 	<div
 		class="mx-auto flex w-[min(1180px,100%-3rem)] items-center justify-between gap-3 py-3 max-md:w-[min(100%-2rem,42rem)] sm:gap-8"
 	>
-		<a href="#top" class="group inline-flex items-center gap-2.5 font-display text-[0.62rem] sm:gap-3.5 sm:text-[0.78rem]">
-			<PixelPlanet
-				r={5}
-				hue={255}
-				ring
-				class="w-9 transition-transform duration-300 ease-[steps(3)] group-hover:-translate-y-1 sm:w-11"
-			/>
-			Boden Harris
-		</a>
+		<a href="#top" class="font-display text-[0.62rem] sm:text-[0.78rem]">Boden Harris</a>
 
 		<nav aria-label="Primary" class="flex items-center gap-1">
 			{#each links as { href, label } (href)}
