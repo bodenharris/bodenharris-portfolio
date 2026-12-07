@@ -142,3 +142,32 @@ export const skills = [
 		items: ['Svelte', 'SvelteKit', 'Tailwind CSS', 'Supabase', 'Unity', 'Docker', 'Git', 'Linux']
 	}
 ];
+
+/*
+ * "What I do for fun": three labelled bunches of photos. Put image files (jpg, png, webp or avif,
+ * as large as you have) in src/lib/assets/photos/<group>/ and list up to three per group below,
+ * by path inside assets/photos, e.g. 'hiking/mt-washington.jpg'. They're shown as-is, never pixelated.
+ */
+export type FunPhoto = {
+	/** Path inside src/lib/assets/photos/, e.g. 'hiking/mt-washington.jpg'. */
+	file: string;
+	/** Describes the photo for screen readers. */
+	alt: string;
+};
+
+export type FunGroup = { id: string; label: string; photos: FunPhoto[] };
+
+export const fun = {
+	groups: [
+		{ id: 'hiking', label: 'Hiking', photos: [] },
+		{ id: 'rugby', label: 'Rugby', photos: [] },
+		{ id: 'games', label: 'Game creation', photos: [] }
+	] as FunGroup[],
+	/**
+	 * Photos that sit softly behind the whole page, taking turns every few seconds:
+	 * a group's id to use its photos, a list of file paths to pick some, or [] for a plain background.
+	 */
+	backdrop: 'hiking' as string | string[],
+	/** Seconds each background photo stays before the next one fades in. */
+	backdropSeconds: 9
+};

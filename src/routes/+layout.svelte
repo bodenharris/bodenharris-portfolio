@@ -2,17 +2,14 @@
 	import './layout.css';
 	import type { LayoutProps } from './$types';
 	import { profiles } from '#lib/content.js';
-	import { starfield } from '#lib/pixel/starfield.js';
-	import { horizon } from '#lib/pixel/horizon.js';
+	import Backdrop from '#lib/components/backdrop.svelte';
 	import SiteHeader from '#lib/components/site-header.svelte';
 
 	let { children }: LayoutProps = $props();
 </script>
 
 <div class="relative min-h-screen overflow-x-clip">
-	<div class="pointer-events-none fixed inset-0 bg-(image:--sky)" aria-hidden="true">
-		<canvas class="pixelated absolute top-0 left-0" {@attach starfield}></canvas>
-	</div>
+	<Backdrop />
 
 	<a
 		href="#main-content"
@@ -27,11 +24,9 @@
 		{@render children()}
 	</main>
 
-	<!-- the footer stands on the horizon of a pixel planet -->
-	<div class="relative mt-12 overflow-hidden pt-36">
-		<canvas class="pixelated pointer-events-none absolute top-0 left-0" aria-hidden="true" {@attach horizon}></canvas>
+	<div class="relative mt-12">
 		<footer
-			class="relative mx-auto flex w-[min(1180px,100%-3rem)] items-center justify-between gap-8 pt-4 pb-12 text-muted-foreground max-md:w-[min(100%-2rem,42rem)] max-sm:flex-col max-sm:items-start max-sm:gap-4"
+			class="relative mx-auto flex w-[min(1180px,100%-3rem)] items-center justify-between gap-8 border-t-4 border-line pt-8 pb-12 text-muted-foreground max-md:w-[min(100%-2rem,42rem)] max-sm:flex-col max-sm:items-start max-sm:gap-4"
 		>
 			<p class="font-display text-[0.7rem]">© {new Date().getFullYear()} Boden Harris</p>
 			<div class="flex flex-wrap gap-6">

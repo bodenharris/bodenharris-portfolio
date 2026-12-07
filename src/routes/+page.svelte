@@ -8,10 +8,12 @@
 	import ContactForm from '#lib/components/contact-form.svelte';
 	import Eyebrow from '#lib/components/eyebrow.svelte';
 	import Glyph from '#lib/components/glyph.svelte';
+	import PhotoGallery from '#lib/components/photo-gallery.svelte';
 	import PageSection from '#lib/components/page-section.svelte';
 	import Portrait from '#lib/components/portrait.svelte';
 	import ProjectCard from '#lib/components/project-card.svelte';
 	import profilePhoto from '#lib/assets/profile.jpg?enhanced';
+	import { showPhotoSection } from '#lib/photos.js';
 
 	const chipColors = ['var(--color-link)', 'var(--color-primary)', 'var(--color-highlight)', 'var(--color-shade)'];
 </script>
@@ -176,6 +178,12 @@
 		{/each}
 	</div>
 </PageSection>
+
+{#if showPhotoSection}
+	<PageSection id="photos" title="What I do for fun">
+		<PhotoGallery />
+	</PageSection>
+{/if}
 
 <PageSection id="contact" class="grid gap-12 md:grid-cols-[minmax(0,0.95fr)_minmax(20rem,0.75fr)] md:gap-[clamp(3rem,8vw,7rem)]">
 	<div {@attach reveal()}>

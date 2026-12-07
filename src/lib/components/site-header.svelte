@@ -2,11 +2,13 @@
 	import { buttonVariants } from '#lib/components/ui/button/index.js';
 	import Glyph from './glyph.svelte';
 	import ThemeToggle from './theme-toggle.svelte';
+	import { showPhotoSection } from '#lib/photos.js';
 
 	const links = [
 		{ href: '#projects', label: 'Projects' },
 		{ href: '#experience', label: 'Experience' },
 		{ href: '#skills', label: 'Skills' },
+		...(showPhotoSection ? [{ href: '#photos', label: 'Photos' }] : []),
 		{ href: '#contact', label: 'Contact' }
 	];
 </script>
