@@ -39,7 +39,7 @@
 	--edge: #1a1c2c;
 	--edge-bright: #1a1c2c;
 	--drop: #b9b5aa;
-	--veil: color-mix(in srgb, var(--background) 82%, transparent);
+	--veil: color-mix(in srgb, var(--background) 70%, transparent);
 	--well: #c2cddb;
 	--line: #c2cddb;
 	--link: #2f4fb8;
@@ -79,7 +79,7 @@
 	--edge: #94b0c2;
 	--edge-bright: #f4f4f4;
 	--drop: #07080f;
-	--veil: color-mix(in srgb, var(--background) 84%, transparent);
+	--veil: color-mix(in srgb, var(--background) 74%, transparent);
 	--well: #07080f;
 	--line: #333c57;
 	--link: #73eff7;

@@ -17,12 +17,14 @@ function picture(file: string): Picture {
 	return found;
 }
 
-export const backdrop = photography.backdrop ? picture(photography.backdrop) : undefined;
-
 export const hikingPhotos: (HikingPhoto & { src: Picture })[] = photography.photos.map((photo) => ({
 	...photo,
 	src: picture(photo.file)
 }));
+
+/** The background photos, in order. Empty means a plain background. */
+export const backdropPhotos: Picture[] =
+	photography.backdrop === 'all' ? hikingPhotos.map((photo) => photo.src) : photography.backdrop.map(picture);
 
 /** The photo section shows once there are photos; the dev server always shows it, with placeholders. */
 export const showPhotoSection = hikingPhotos.length > 0 || dev;

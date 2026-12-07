@@ -159,8 +159,13 @@ export type HikingPhoto = {
 };
 
 export const photography = {
-	/** One photo to sit softly behind the whole page. Leave it undefined for a plain background. */
-	backdrop: undefined as string | undefined,
+	/**
+	 * Photos that sit softly behind the whole page, taking turns every few seconds.
+	 * 'all' uses every photo below; or list file names to pick some; [] keeps the background plain.
+	 */
+	backdrop: 'all' as 'all' | string[],
+	/** Seconds each background photo stays before the next one fades in. */
+	backdropSeconds: 9,
 	intro: 'When I’m not at a keyboard I’m usually on a trail. A few photos from along the way.',
 	photos: [] as HikingPhoto[]
 };

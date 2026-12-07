@@ -21,5 +21,5 @@ npm run dev
 - `src/lib/content.ts` - all the text: projects, experience, skills, links, photo captions
 - `src/routes/layout.css` - theme colours (day and night) and the pixel utilities
 - `src/lib/pixel/` - the canvas art: planets, sprites, the cow abduction
-- `src/lib/assets/hiking/` - hiking photos; list them (and an optional page backdrop) under `photography` in `content.ts`
+- `src/lib/assets/hiking/` - hiking photos; list them under `photography` in `content.ts`; they also take turns as the page background
 - `src/lib/contact.remote.ts` - the contact form, forwarded to Formspree

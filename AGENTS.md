@@ -18,5 +18,5 @@ Most of this tech stack had a recent major version, so your training data is lik
 
 - Site copy lives in `src/lib/content.ts`; change it there, not in markup.
 - The look is pixel-art panels on a plain, flat page background: hard 4px edges, `steps()` easing, no rounded corners or blur. Colour tokens and the `pixel-box` / `pixel-button` / `label-mono` utilities are in `src/routes/layout.css`, and the shadcn components are restyled to match.
-- Hiking photos live in `src/lib/assets/hiking/` and are listed under `photography` in `content.ts` (`src/lib/photos.ts` loads them with enhanced-img). `photography.backdrop` optionally puts one behind the whole page under the `--veil` overlay. Photos are never pixelated.
+- Hiking photos live in `src/lib/assets/hiking/` and are listed under `photography` in `content.ts` (`src/lib/photos.ts` loads them with enhanced-img). `photography.backdrop` cycles them (all by default) behind the whole page under the `--veil` overlay (`backdrop.svelte`). Photos are never pixelated.
 - Night is the `.dark` class on `<html>`, set before paint by the script in `src/app.html`.
