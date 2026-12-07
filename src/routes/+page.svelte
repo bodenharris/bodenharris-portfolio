@@ -180,7 +180,7 @@
 </PageSection>
 
 {#if showPhotoSection}
-	<PageSection id="photos" title="Trails">
+	<PageSection id="photos" title="What I do for fun">
 		<PhotoGallery />
 	</PageSection>
 {/if}

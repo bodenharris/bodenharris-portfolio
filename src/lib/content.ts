@@ -166,6 +166,5 @@ export const photography = {
 	backdrop: 'all' as 'all' | string[],
 	/** Seconds each background photo stays before the next one fades in. */
 	backdropSeconds: 9,
-	intro: 'When I’m not at a keyboard I’m usually on a trail. A few photos from along the way.',
 	photos: [] as HikingPhoto[]
 };

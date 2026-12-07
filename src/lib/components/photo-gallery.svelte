@@ -1,14 +1,11 @@
 <script lang="ts">
 	import { dev } from '$app/env';
-	import { photography } from '#lib/content.js';
 	import { hikingPhotos } from '#lib/photos.js';
 	import { reveal } from '#lib/reveal.js';
 
 	// Until real photos are listed, the dev server shows empty frames so the layout can be judged.
 	const placeholders = dev && hikingPhotos.length === 0 ? 3 : 0;
 </script>
-
-<p class="mb-10 max-w-2xl leading-relaxed text-muted-foreground" {@attach reveal()}>{photography.intro}</p>
 
 <ul class="grid gap-x-7 gap-y-10 sm:grid-cols-2 lg:grid-cols-3">
 	{#each hikingPhotos as photo, index (photo.file)}
