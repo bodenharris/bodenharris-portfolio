@@ -1,5 +1,5 @@
 <script lang="ts">
-	import { photography } from '#lib/content.js';
+	import { fun } from '#lib/content.js';
 	import { backdropPhotos } from '#lib/photos.js';
 
 	let current = $state(0);
@@ -11,7 +11,7 @@
 		const timer = setInterval(() => {
 			if (reduced.matches || document.hidden) return;
 			current = (current + 1) % backdropPhotos.length;
-		}, photography.backdropSeconds * 1000);
+		}, fun.backdropSeconds * 1000);
 		return () => clearInterval(timer);
 	}
 </script>
