@@ -171,7 +171,10 @@ export const fun = {
 		{
 			id: 'rugby',
 			label: 'Rugby',
-			photos: [{ file: 'rugby/rugby-1.jpg', alt: 'Two teammates in white rugby jerseys standing arm in arm on a sunny pitch' }]
+			photos: [
+				{ file: 'rugby/rugby-1.jpg', alt: 'Two teammates in white rugby jerseys standing arm in arm on a sunny pitch' },
+				{ file: 'rugby/rugby-2.jpg', alt: 'A player in a red and white UMass jersey carrying the ball and stepping past a defender in black' }
+			]
 		},
 		{ id: 'games', label: 'Game creation', photos: [] }
 	] as FunGroup[],
