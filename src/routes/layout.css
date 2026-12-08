@@ -11,7 +11,7 @@
  * Pixel-art panels on a plain, calm page. Palette based on Sweetie 16; every edge is a hard 4px step.
  * The shadcn tokens map onto the palette, plus a few extras the pixel art needs.
  * The page itself is a flat colour; a hiking photo can sit behind it (see backdrop.svelte),
- * softened by --veil so the panels stay readable.
+ * softened at night by --veil so the panels stay readable (by day it shows unveiled).
  */
 
 /* Day */
@@ -39,7 +39,7 @@
 	--edge: #1a1c2c;
 	--edge-bright: #1a1c2c;
 	--drop: #b9b5aa;
-	--veil: color-mix(in srgb, var(--background) 70%, transparent);
+	--veil: transparent;
 	--well: #c2cddb;
 	--line: #c2cddb;
 	--link: #2f4fb8;
